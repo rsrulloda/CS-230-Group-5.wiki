@@ -25,3 +25,10 @@ Toy companies such as lego could reduce waste through the usage of holograms.
 Apple Worldwide Developers Conference, Facebook F8, Google I/O
 # D. Teams
 ### CEO: Anh
+About
+### COO: Ron
+About
+### CMO: Shara
+About
+### CTO: David
+About
