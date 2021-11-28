@@ -1,5 +1,3 @@
-# Item 3: Ethics Policy
-
 ## Core Items
 * **Accountability**: Admit to your own faults and learn from the mistake.
 * **Respect**: Be inclusive. Treat others as you would like to be treated. Treat everyone fairly. 
