@@ -1,4 +1,4 @@
-# Item 2: Cultural Policy
+# Item 3: Ethics Policy
 
 ## Core Items
 * **Accountability**: Admit to your own faults and learn from the mistake.
