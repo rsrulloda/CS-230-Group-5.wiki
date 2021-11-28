@@ -1,5 +1,3 @@
-# Item 2: Cultural Policy
-
 ## A: Core Values
 * **Passion**: Passion generates excitement for what we do and how we do it.
 * **Innovation**: We encourage creative, thoughtful, and inspirational ideas.
