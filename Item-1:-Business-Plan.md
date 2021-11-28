@@ -50,7 +50,7 @@ Shara is the Chief Marketing Officer. She is responsible for HoloInteract’s ma
 
 <a href="a"> <img src = "https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_1280.png" width="150" height="150"> </a>
 ### CTO: David
-David is the Chief Technology Officer and will 
+David is the Chief Technology Officer and will be responsible for managing the technology infrastructure. A soon to be graduate of CSUEB, David has learned throughout his years that technology is constantly evolving and making sure the best technology and practices are put to use during his time at HoloInteract.
 
 ## E: Strategy
 ### Case Study:
