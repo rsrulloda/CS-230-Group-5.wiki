@@ -42,7 +42,8 @@ About
 ### COO: Ron
 About
 
-### CMO: Shara
+<a href="a"> <img src = "https://i.imgur.com/csnoRVi.jpg?1" width="150" height="150"> </a>
+### CMO: Yentishara Moh Hasim
 Shara is the Chief Marketing Officer. She is responsible for HoloInteracts marketing efforts such as customer research, strategy, online marketing, and customer communications. She links the company's innovations, products, and services to build the company's brand to create awareness. Her strengths are being empathic as she want to treat others as she wants to be treated. She is resilient and dedicated who uses her failure as an opportunity to reflect and motivate herself.
 
 ### CTO: David
