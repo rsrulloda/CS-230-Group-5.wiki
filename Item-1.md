@@ -23,3 +23,5 @@ https://www.sbir.gov/
 Toy companies such as lego could reduce waste through the usage of holograms.
 ### Conferences to Present Product
 Apple Worldwide Developers Conference, Facebook F8, Google I/O
+# D. Teams
+### CEO: Anh
