@@ -12,4 +12,14 @@ Inspiration for the company was found in a  museum about intractable holograms i
 * For elders, it is easier to interact with holograms than a screen on a phone.
 * It helps children develop their imaginations.
 * For architecture, the ability to assemble and disassemble.
-* Decrease waste for the environment. 
+* Decrease waste for the environment.
+## C. External Opportunities that Exist
+### Co-Marketing
+will work great with glasses type of technology, toy companies, and phone manufacturers.
+### Funding Opportunities
+https://www.sba.gov/about-sba-navigation-structure/technology-sbirsttr
+https://www.sbir.gov/
+### Co-Development Opportunities with other Companies
+Toy companies such as lego could reduce waste through the usage of holograms.
+### Conferences to Present Product
+Apple Worldwide Developers Conference, Facebook F8, Google I/O
