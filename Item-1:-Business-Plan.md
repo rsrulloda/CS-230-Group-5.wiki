@@ -19,7 +19,10 @@ Inspiration for the company was found in a  museum about intractable holograms i
 ## C. External Opportunities that Exist
 
 ### Co-Marketing
-Product will work great with AR/VR technology integrated into glasses, toy companies, and phone manufacturers.
+* Product will work great with AR/VR technology integrated into glasses, toy companies, and phone manufacturers.
+* It can be used by toy companies such as lego to promote children's imagination.
+* It can be used phone manufacturers like Apple to cater to the older generation through user-friendliness.
+* It will help architecture companies with making blueprints.
 
 ### Funding Opportunities
 https://www.sba.gov/about-sba-navigation-structure/technology-sbirsttr<br> 
@@ -40,14 +43,33 @@ About
 About
 
 ### CMO: Shara
-About
+Shara is the Chief Marketing Officer. She is responsible for HoloInteracts marketing efforts such as customer research, strategy, online marketing, and customer communications. She links the company's innovations, products, and services to build the company's brand to create awareness. Her strengths are being empathic as she want to treat others as she wants to be treated. She is resilient and dedicated who uses her failure as an opportunity to reflect and motivate herself.
 
 ### CTO: David
 About
 
 ## E: Strategy
 ### Case Study:
-LG projectors that are interact-able. https://www.lg.com/us/business/projectors-for-business?gclid=CjwKCAjwzaSLBhBJEiwAJSRokm0CN0oHBsS3LFT58bHKF_1KGX4vYGNLPhXTxpeHhMrolNEUsxbyxhoCdzMQAvD_BwE
+HYPERVSN is a company that develops interactive holographic displays that provides an immersive experience for viewers.<br>
+https://irp-cdn.multiscreensite.com/68fb84ce/files/uploaded/HYPERVSN%20Wall%20Overview.pdf<br>
+https://41252621-3e17-4a77-b15e-d187575bd2d9.filesusr.com/ugd/7788b0_bf1fd156c58a4648bb9e2e7cb01aa216.pdf<br>
+
+### What was learned from it?<br>
+The use of holograms get people's attention. According to the case study, there is an increase in sales for their client when using their holographic product. People are fascinated by it so this technology can be used for advertising to fund other projects to develop the technology more.
+
+### Key Milestones
+**Objective**: Launch a website<br>
+**Key Results**:Increase company popularity by 10% through users visiting the website.Gather information on at least 10 interested users.
+
+**Objective**: Activate user-testing of our product<br>
+**Key Results**: Conduct at least 20 user testing and interview session for using the product. Get 12 interviews from early-stage customers. Analyze the data given by interviewee and agree on 3 areas to be worked on.
+
+### 3-5 Year Milestones
+**Objective**: Become a leader in the industry and increase the visibility of our expertise<br>
+**Key Results**: Increase mentions of the company on the web by 30%. Achieve 50 articles about our products.
+
+### How to differentiate from other companies?
+The main purpose of our company is to make lives more convinient for others. While we are thinking of using our holograms for advertising, we want to further the technology so it can be used for more. We want to be able to provide ease in usage so it can be used by everyone.
 
 ## F: Slogan
 ### Bringing holographic interaction to the world.
