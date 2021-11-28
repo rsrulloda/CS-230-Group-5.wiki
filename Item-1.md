@@ -35,7 +35,7 @@ Toy companies such as lego could reduce waste through the usage of holograms.
 ### Conferences to Present Product
 Apple Worldwide Developers Conference, Facebook F8, Google I/O
 
-# D. Teams
+## D. Teams
 
 ### CEO: Anh
 About
@@ -48,3 +48,10 @@ About
 
 ### CTO: David
 About
+
+## E: Strategy
+### Case Study:
+LG projectors that are interact-able. https://www.lg.com/us/business/projectors-for-business?gclid=CjwKCAjwzaSLBhBJEiwAJSRokm0CN0oHBsS3LFT58bHKF_1KGX4vYGNLPhXTxpeHhMrolNEUsxbyxhoCdzMQAvD_BwE
+
+## F: Slogan
+### Bringing holographic interaction to the world.
