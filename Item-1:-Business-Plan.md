@@ -42,7 +42,7 @@ About:
 
 <a href="a"> <img src = "https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_1280.png" width="150" height="150"> </a>
 ### COO: Ron
-About:
+Ron is the Chief Operating Officer. He is responsible for overseeing the day-to-day administrative and operational functions of HoloInteracts. Overseeing a startup company as an executive requires a handful of skills and strengths. One of his strengths would be decision making. Making the right decisions for HoloInteracts is vital for the future success of the company. He needs to ensure the smooth operation of the company by making the right decisions. 
 
 <a href="a"> <img src = "https://i.imgur.com/csnoRVi.jpg?1" width="150" height="150"> </a>
 ### CMO: Yentishara Moh Hasim
@@ -50,7 +50,7 @@ Shara is the Chief Marketing Officer. She is responsible for HoloInteract’s ma
 
 <a href="a"> <img src = "https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_1280.png" width="150" height="150"> </a>
 ### CTO: David
-About:
+David is the Chief Technology Officer and will 
 
 ## E: Strategy
 ### Case Study:
