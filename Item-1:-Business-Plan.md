@@ -1,7 +1,3 @@
-Welcome to the CS-230-Group-5 wiki!
-
-# Item 1: Business Plan
-
 ## A. Company Name: HoloInteract
 
 ## B. Long-Term Vision Statement
