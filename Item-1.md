@@ -15,7 +15,7 @@ Inspiration for the company was found in a  museum about intractable holograms i
 * Decrease waste for the environment.
 ## C. External Opportunities that Exist
 ### Co-Marketing
-will work great with glasses type of technology, toy companies, and phone manufacturers.
+Product will work great with AR/VR technology integrated into glasses, toy companies, and phone manufacturers.
 ### Funding Opportunities
 https://www.sba.gov/about-sba-navigation-structure/technology-sbirsttr
 https://www.sbir.gov/
