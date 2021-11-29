@@ -38,7 +38,7 @@ Apple Worldwide Developers Conference, Facebook F8, Google I/O
 
 <a href="a"> <img src = "https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_1280.png" width="150" height="150"> </a>
 ### CEO: Anh
-About:
+Anh is the founder and CEO of HoloInteract who had the idea of forming the company after a visit to a museum. He will guide the company towards a future where HoloInteract is successful and thriving in an environment that fully accepts and welcomes holographic interactions.
 
 <a href="a"> <img src = "https://cdn.pixabay.com/photo/2016/08/08/09/17/avatar-1577909_1280.png" width="150" height="150"> </a>
 ### COO: Ron
